@@ -641,19 +641,17 @@ Icon: file:///Library/PreferenceBundles/Spotlightless11.bundle/Spotlightless11@2
 Name: Spotlightless11 VH
 
 Package: mt-jailbreak.storeauthfix
-Version: 1.4
+Version: 1.5
 Architecture: iphoneos-arm
 Maintainer: Minh Tuấn Repo
-Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), firmware (<< 14.0)
 Recommends: preferenceloader
 Filename: debians/StoreAuthFix.deb
-Size: 11972
-MD5sum: e93695ec274593874067fb3805d6cb04
-SHA1: 72a5bd3ca111b1cf5ef84373a8a10cc02419c6cd
-SHA256: c0739a5fce4bba1bec563009fa1f3674733935f2cf7db991174354e1c19d2b43
+Size: 11924
+MD5sum: 3a6f970d0bf035b8ace48ee493d12d90
+SHA1: ca96f9b02691b7f6b8c3553b7785d806209ea331
+SHA256: 0d5b04fd5e408357523652b8f0106bb682483dc479f8244f4f6b929d12f980b5
 Section: Tinh chinh Việt hoá
-Homepage: https://t.me/cmplog
 Description: Khắc phục lỗi đăng nhập App Store và iTunes Store trên iOS 8–13: chuyển hướng địa chỉ xác thực MZFinance bị Apple vô hiệu hóa sang địa chỉ mới auth.itunes.apple.com/auth/v1/native. Đã thử nghiệm trên iOS 10.3.3 (iPhone 6s) và 10.3.4 (iPhone 5).
 Author: computershik
 Name: StoreAuthFix
