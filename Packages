@@ -1,3 +1,19 @@
+Package: com.computershik73.storeauthfix
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: Minh Tuấn Repo
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), firmware (<< 14.0)
+Recommends: preferenceloader
+Filename: debians/StoreAuthFix.deb
+Size: 11924
+MD5sum: 36656229a3c3902d7b60f6b47827dcb3
+SHA1: 3a094f63b8b8655bab2a03bff038e889277380c7
+SHA256: e7d108a5a483bd423a8d996f5f86e58156c3742fde0838c839c8a3968cc273a7
+Section: Tinh chỉnh Việt hoá
+Description: Khắc phục lỗi đăng nhập App Store và iTunes Store trên iOS 8–13: chuyển hướng địa chỉ xác thực MZFinance bị Apple vô hiệu hóa sang địa chỉ mới auth.itunes.apple.com/auth/v1/native. Đã thử nghiệm trên iOS 10.3.3 (iPhone 6s) và 10.3.4 (iPhone 5).
+Author: computershik
+Name: StoreAuthFix
+
 Package: com.ichitaso.quickcc
 Version: 1.1.4
 Architecture: iphoneos-arm
